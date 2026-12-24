@@ -145,8 +145,22 @@ app.put('/videogames/:id', (req, res) => {
     6. Responder con un JSON de éxito: res.json({ message: 'Videojuego eliminado' })
 */
 // TODO: Escribe aquí la ruta DELETE /videogames/:id
-
-
+app.delete('/videogames/:id', (req, res) => {
+    const id = req.params.id;
+    const sql = 'DELETE FROM Videojuegos WHERE id = ?';
+    db.run(sql, [id], function (err) {
+        if (err) {
+            console.error('Error al eliminar el videojuego:', err.message);
+            res.status(500).json({ error: 'Error al eliminar el videojuego' });
+            return;
+        }
+        if (this.changes === 0) {
+            res.status(404).json({ error: 'No se encontró el videojuego a eliminar' });
+            return;
+        }
+        res.json({ message: 'Videojuego eliminado exitosamente' });
+    });
+});
 
 // Iniciar el servidor
 app.listen(PORT, () => {

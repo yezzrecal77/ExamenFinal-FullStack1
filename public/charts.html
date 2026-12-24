@@ -135,23 +135,23 @@
             // sugeridas. No es necesario modificar el resto de la función.
             const options = {
                 // Pista 1: cambia el texto que aparece arriba del gráfico: Porcentaje de Juegos por Plataforma
-                title: 'Sin título aún',
+                title: 'Porcentaje de Juegos por Plataforma',
                 backgroundColor: 'transparent',
                 // Pista 2: usa true para mostrar la torta con efecto 3D.
-                is3D: false,
+                is3D: true,
                 chartArea: { width: '90%', height: '80%' },
                 legend: {
                     // Pista 3: prueba las posiciones 'right', 'bottom' o 'none'.
-                    position: 'right',
+                    position: 'bottom',
                     textStyle: { color: '#cbd5e1' }
                 },
                 // Pista 4: opcional cambia estos colores por otros colores CSS.
-                colors: ['#38bdf8', '#818cf8', '#c084fc', '#f472b6', '#34d399'],
+                colors: ['#38bdf8', '#818cf9', '#c084fc', '#f472b6', '#34d399'],
                 titleTextStyle: { color: '#38bdf8', fontSize: 16 }
             };
 
             // Pista 5: Cambiar el tipo de gráfico a PieChart.
-            const chart = new google.visualization.ColumnChart(document.getElementById('platform_chart_div'));
+            const chart = new google.visualization.PieChart(document.getElementById('platform_chart_div'));
             chart.draw(data, options);
         }
 

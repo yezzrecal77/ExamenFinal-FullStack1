@@ -25,8 +25,8 @@
  * ==================================================================== */
 
 body {
-    /* Fondo Azul para versión Desktop */
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    /* Fondo violeta/lila para versión Desktop */
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%);
     color: #f8fafc;
     min-height: 100vh;
     padding: 30px 20px;
@@ -47,9 +47,9 @@ header {
 
 h1 {
     font-size: 2.5rem; /* Tamaño de fuente grande */
-    color: #38bdf8; /* Azul brillante */
+    color: #c4b5fd; /* Violeta clarito */
     margin-bottom: 10px;
-    text-shadow: 0 2px 10px rgba(56, 189, 248, 0.3);
+    text-shadow: 0 2px 10px rgba(196, 181, 253, 0.3);
 }
 
 header p {
@@ -66,24 +66,24 @@ nav {
 }
 
 nav a {
-    color: #38bdf8;
+    color: #c4b5fd;
     text-decoration: none;
     padding: 8px 18px;
-    border: 2px solid #38bdf8;
+    border: 2px solid #c4b5fd;
     border-radius: 25px;
     font-weight: 600;
-    background-color: rgba(56, 189, 248, 0.1);
+    background-color: rgba(196, 181, 253, 0.1);
 }
 
 nav a:hover, nav a.active {
-    background-color: #38bdf8;
+    background-color: #c4b5fd;
     color: #0f172a;
-    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+    box-shadow: 0 4px 15px rgba(196, 181, 253, 0.4);
 }
 
 /* Secciones / Tarjetas */
 .card {
-    background-color: #1e293b;
+    background-color: #312e81;
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
     padding: 25px;
@@ -92,10 +92,10 @@ nav a:hover, nav a.active {
 }
 
 .card h2 {
-    color: #38bdf8;
+    color: #c4b5fd;
     margin-bottom: 20px;
     font-size: 1.6rem;
-    border-bottom: 2px solid rgba(56, 189, 248, 0.2);
+    border-bottom: 2px solid rgba(196, 181, 253, 0.2);
     padding-bottom: 8px;
 }
 
@@ -124,20 +124,20 @@ label {
 input, select {
     padding: 12px 15px;
     border-radius: 8px;
-    border: 1px solid #334155;
-    background-color: #0f172a;
+    border: 1px solid #4c1d95;
+    background-color: #1e1b4b;
     color: #ffffff;
     font-size: 1rem;
     outline: none;
 }
 
 input:focus, select:focus {
-    border-color: #38bdf8;
-    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+    border-color: #c4b5fd;
+    box-shadow: 0 0 0 3px rgba(196, 181, 253, 0.2);
 }
 
 button.btn-primary {
-    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    background: linear-gradient(135deg, #6d28d9, #c4b5fd);
     color: #ffffff;
     font-weight: 700;
     padding: 14px;
@@ -149,7 +149,7 @@ button.btn-primary {
 
 button.btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
+    box-shadow: 0 6px 20px rgba(196, 181, 253, 0.4);
 }
 
 /* Tabla de videojuegos */
@@ -166,24 +166,24 @@ table {
 th, td {
     padding: 14px;
     text-align: left;
-    border-bottom: 1px solid #334155;
+    border-bottom: 1px solid #4c1d95;
 }
 
 th {
     background-color: #0f172a;
-    color: #38bdf8;
+    color: #c4b5fd;
     font-size: 1rem;
     text-transform: uppercase;
     letter-spacing: 0.5px;
 }
 
 tr:hover {
-    background-color: rgba(56, 189, 248, 0.05);
+    background-color: rgba(196, 181, 253, 0.05);
 }
 
 .badge-score {
-    background-color: rgba(56, 189, 248, 0.2);
-    color: #38bdf8;
+    background-color: rgba(196, 181, 253, 0.2);
+    color: #c4b5fd;
     padding: 4px 10px;
     border-radius: 12px;
     font-weight: 700;
@@ -244,7 +244,7 @@ tr:hover {
 @media (max-width: 768px) {
     body {
         /* Fondo Verde para versión Móvil */
-        background: linear-gradient(135deg, #064e3b 0%, #047857 50%, #064e3b 100%);
+        background: linear-gradient(135deg, #06114e 0%, #047857 50%, #064e3b 100%);
         padding: 15px 10px;
         font-size: 0.95rem; /* Texto más pequeño en móvil */
     }
